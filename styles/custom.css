@@ -1,0 +1,5 @@
+
+/* Minimal custom CSS. Tailwind is loaded via CDN. */
+:focus-visible { outline: 2px solid #22D3EE; outline-offset: 2px; }
+.fade-in { opacity: 0; transform: translateY(8px); transition: opacity .25s ease, transform .25s ease; }
+.fade-in.show { opacity: 1; transform: translateY(0); }
